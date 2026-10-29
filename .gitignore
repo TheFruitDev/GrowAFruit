@@ -1,0 +1,21 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Blender autosave backups (.blend files themselves are kept)
+*.blend1
+*.blend2
+
+# Python
+__pycache__/
+*.pyc
+
+# Roblox Studio lock / autosave files
+*.rbxl.lock
+*.rbxlx.lock
+
+# Editors
+.vscode/
+.idea/

@@ -1,0 +1,10 @@
+- [Grow a Fruit for Power project](project-grow-a-fruit.md) — the user's commercial Roblox game; docs live in Desktop/Grow a Fruit (CLAUDE.md, DEVELOPMENT_PLAN.md, DEVLOG.md)
+- [Design decisions](design-decisions.md) — greenhouse + capsule pots, cash/sec, pluck-and-eat powers, global 5-min shop with all 15 fruits, Secret rarity, PvE, 3 zones
+- [Working style](user-working-style.md) — full Studio access, equal partners, remember a lot, discuss major design changes
+- [Paid random items policy](roblox-paid-random-policy.md) — Roblox rules on luck boosts/odds/PolicyService that constrain monetization
+- [Image upload + UI art prefs](image-upload-workflow.md) — localhost http server for upload_image; static icons, only featured packs animate; seed images
+- [Future feature ideas](future-ideas.md) — achievement currency, fruit awakenings via trials, PvP colosseum, crafting/DNA/trading + my input
+- [Quests/pets/trials roadmap](roadmap-quests-pets-trials.md) — 2026-10-23 design: discovered quests, tutorial, witch, pets/eggs, trials, dailies, gardening packs, build order
+- [Studio playtest gotchas](studio-playtest-gotchas.md) — half-height viewport at Play start; re-test after edits made during Play
+- [Codex VFX pipeline](codex-vfx-pipeline.md) — Claude = gameplay, Codex = VFX/animation; docs/vfx handoff, pilot Ember Phoenix Rise, integration to-dos
+- [Garden-bed UI style](ui-garden-bed-style.md) — required look: dirt + grass windows, vine chat, FredokaOne only, pets/store layouts, "!" + arrow trail guidance

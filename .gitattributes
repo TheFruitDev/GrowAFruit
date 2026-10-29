@@ -1,0 +1,9 @@
+# Same line endings (LF) on Windows and Mac, so files never look changed just from switching machines
+* text=auto eol=lf
+*.rbxl binary
+*.rbxm binary
+*.blend binary
+*.glb binary
+*.fbx binary
+*.png binary
+*.jpg binary
