@@ -4,6 +4,15 @@ Commercial Roblox game (working title). The game itself lives in Roblox Studio (
 
 This folder is the GitHub repo `TheFruitDev/GrowAFruit` (private), shared between the owner's Windows desktop and MacBook. Pull before working; commit and push at the end of a session. The Roblox place itself lives in Roblox's cloud, not in git.
 
+**New session or other computer? Read `docs/START_HERE.md` first**: current status, code map, testing recipe, gotchas.
+
+**Logging is detailed, every session** (the next session may be on the other computer with zero context). End each session with:
+1. a DEVLOG entry: goal, per-file changes, Studio-only changes, how it was tested and the results, what's not done, decisions, next step; plus refreshed In-Progress / Known Bugs / Next Steps
+2. an update to START_HERE §4 "Current status"
+3. a commit + push with a detailed message: bullets per area, plus "Tested:" and "Not done:" lines
+
+Full rules: `docs/START_HERE.md` §9.
+
 Read these first, every session:
 - `docs/claude-notes/`: Claude's memory notes (project history, decisions, working style). Read them when this machine's Claude memory is empty, and keep them updated when memory changes
 - `DEVELOPMENT_PLAN.md`: approved direction, architecture, balance numbers, roadmap

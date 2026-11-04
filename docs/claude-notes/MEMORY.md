@@ -6,5 +6,6 @@
 - [Future feature ideas](future-ideas.md) — achievement currency, fruit awakenings via trials, PvP colosseum, crafting/DNA/trading + my input
 - [Quests/pets/trials roadmap](roadmap-quests-pets-trials.md) — 2026-10-23 design: discovered quests, tutorial, witch, pets/eggs, trials, dailies, gardening packs, build order
 - [Studio playtest gotchas](studio-playtest-gotchas.md) — half-height viewport at Play start; re-test after edits made during Play
+- [Detailed logging, two machines](detailed-logging-two-machines.md) — GitHub TheFruitDev/GrowAFruit; pull first; end every session with detailed DEVLOG + START_HERE status + detailed commit/push
 - [Codex VFX pipeline](codex-vfx-pipeline.md) — Claude = gameplay, Codex = VFX/animation; docs/vfx handoff, pilot Ember Phoenix Rise, integration to-dos
 - [Garden-bed UI style](ui-garden-bed-style.md) — required look: dirt + grass windows, vine chat, FredokaOne only, pets/store layouts, "!" + arrow trail guidance

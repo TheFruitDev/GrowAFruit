@@ -1436,17 +1436,31 @@ All items from this request are done.
   - FOV integration
   - reduce-flash / reduce-camera-motion settings toggles
 
-## In-Progress
-- **Garden v2**, built in stages and playtested after each:
-  1. ~~Plots, free placement, collector, seed hotbar~~ ✅ done
-  2. ~~Trees with 3 fruit slots: regrow, weight + mutation rolls, best-ever income~~ ✅ done (name tags with records come with stage 4)
-  2. Trees with 3 fruit slots: regrow, weight + mutation rolls, best-ever income, name tags
-  3. ~~Storage: pluck/eat/swap, battle swap column + 4 s eat, selling fruit~~ ✅ done
-  4. ~~Show-off: inspect, likes, heaviest-fruit leaderboards, announcements~~ ✅ done
-  5. Steal (later, with monetization)
-- **Zone gameplay (after Garden v2):** needs the user's sign-off. The proposal is enemies spawning along each zone, a zone boss at the end of each zone, and the gate `Barrier` turning solid until you've beaten the previous zone's boss. This reuses EnemyService (AI and enemy defs) and replaces the private-arena flow. Phase 5 (upgrades) comes after.
+### GitHub repo + onboarding docs (2026-10-29 → 2026-11-03, Windows desktop)
+- **Goal:** the owner wants to work from both the Windows desktop and a MacBook. They asked for a GitHub repo holding all the docs and files, and from now on **much more detailed DEVLOG entries and commit messages**, because a session on the other computer starts with no context.
+- **Repo:**
+  - `https://github.com/TheFruitDev/GrowAFruit` (private), branch `main`. First commit `b83d33c`: 192 files.
+  - This PC's Git signs in as `TheFruitDev` through Git Credential Manager (the remote URL includes the username). Another saved account, `BraydenReuter`, has no access to the repo.
+- **Files added:**
+  - `.gitignore`: OS junk, Blender `.blend1` backups, Python cache, Studio lock files.
+  - `.gitattributes`: LF line endings for text on both machines; binaries marked.
+  - `SETUP_MAC.md`: a light clone that skips `3D gen/`, `Milestones/` and `Seed Images/` (about 150 MB), plus the per-session pull/push routine.
+  - `docs/claude-notes/`: a copy of Claude's memory notes, because memory is per-machine.
+  - **`docs/START_HERE.md`:** the onboarding page. Project summary, roles, reading order, **current status**, repo map, code map, tools, testing recipe, gotchas, logging rules.
+- **CLAUDE.md:** now says to read START_HERE first, with the detailed-logging rule (DEVLOG + START_HERE status + detailed commit, every session).
+- **Pre-push scan:** no keys, tokens, passwords, emails or local file paths in the repo.
+- **Seen, not reviewed:** Codex has started the VFX pilot (`ClientModules/VFX/*`, `MoveEffects/Ember.luau`, `PoseDataVFX.luau`, about 550 lines). Its manifest is still empty.
+- **Also refreshed** the In-Progress / Known Bugs / Next Steps sections below (they still described October 19–20 plans).
+- **Not done:** the MacBook itself isn't set up yet (the owner follows `SETUP_MAC.md`).
 
-## Planned (see DEVELOPMENT_PLAN v2)
+## In-Progress
+- **Codex VFX pilot:** Ember C "Phoenix Rise" (`docs/vfx/03_PILOT_EMBER_PHOENIX_RISE.md`). Codex is building it. When the manifest says "Ready for review":
+  1. review it in Studio with the owner
+  2. answer the "Requests to Claude"
+  3. write the wave-A briefs
+- **Later (owner's call):** garden "Steal" feature (with monetization), fruit awakenings via trials, PvP colosseum, crafting/trading (`docs/claude-notes/future-ideas.md`).
+
+## Original plan (historical; all phases 1–8 are built; see DEVELOPMENT_PLAN v2)
 1. Foundation: ProfileStore data, Net module, greenhouse base assignment, cash, HUD
 2. Greenhouse loop: global 5-min shop, planting, growth, mutation reveal, cash/sec + collect, offline income
 3. Powers: pluck & eat / unequip, base combat, first full fruit kit (Sprout)
@@ -1460,14 +1474,15 @@ All items from this request are done.
 
 ## Known Bugs / Issues
 - Before launch: create the Zone Teleport pass (and all other passes/products) on the Creator Dashboard and paste the real Ids into Config/Monetization (all are still 0).
-- Studio "Enable Studio Access to API Services" is OFF → ProfileStore runs in mock mode in Studio (nothing saves between playtests). User needs to turn it on (Game Settings → Security).
-- User's Studio has an installed plugin **"pickaxe" (asset 3937974636, by RFN_Games, 2019)** that injects a LocalScript into every playtest and errors. Suspicious; recommended uninstall. Place itself verified clean (only our 15 scripts).
-- Capsule glass fades when viewed through a greenhouse wall (Roblox transparency sorting); looks fine from inside.
+- ~~Studio API access OFF~~: it's ON now, so Studio playtests save real data. Always test with a temp `DataStoreName`.
+- (Unverified since 2026-10-18) User's Studio had an installed plugin **"pickaxe" (asset 3937974636, by RFN_Games, 2019)** that injects a LocalScript into every playtest and errors. Suspicious; recommended uninstall. Place itself verified clean (only our 15 scripts).
 - Scripts are now auto-backed-up by Studio **Script Sync** into `scripts/` (Services, Modules, Packages, Shared, Controllers, ClientModules). The two entry scripts (Bootstrap, ClientBootstrap) aren't in synced folders → hand copies in `scripts/_manual-backups/`. Old `src/` deleted.
 - Pets: real pet models still to come (placeholders now); `PetSlot3` pass Id is 0.
 - Before launch: real Ids for `PetStorage` and `TokensS/M/L` products; add a few `Monetization.Codes`.
 - **Studio test data is now real saved data** (API access on): the dev account has stages cleared, extra cash/seeds from testing. Before launch, change `GameSettings.DataStoreName` (e.g. `PlayerData_v1` → `PlayerData_live1`) so everyone starts fresh.
-- No sound effects yet (planting, collect, rare grow, restock, abilities, hits) — need sound asset IDs.
+- Sounds: combat and UI sounds exist (`ClientModules/Sounds` IDS + per-fruit sets). No move-specific sounds yet (Codex/VFX waves).
+- Fruit move overhaul: Gravity/Tempest/Aurora/Gem/Thunderbird moves not fired one by one yet; Fruits `Role` texts still describe the old kits.
+- Royal (Gem) fruit model imports gray. The textures are uploaded (ids in the 2026-10-28 entry) and need attaching as a SurfaceAppearance.
 - **Name conflict to confirm with user:** the model matching `Asteroid.png` (purple, rings + orbiting chunks) was set up as **Gravity** (matches the brief's Gravity description). `Gravity.png` (portal swirl + crystals) actually matches the brief's **Rift** description. If the user wants it the other way, rename the model in `ReplicatedStorage.Assets.FruitModels`.
 - Ability bar / badge not yet checked on a phone-size screen.
 - Luck upgrade affects mutation odds only; shop rare-stock luck (personal bonus restock) is not built yet.
@@ -1515,9 +1530,16 @@ All items from this request are done.
   - **Rule going forward:** scan every free model for scripts before using it, and never paste "recovery" commands from in-game popups.
 
 ## Next Steps
-1. User: enable Studio API access, uninstall the "pickaxe" plugin, enable Script Sync, save/publish the place.
-2. Re-test persistence (rejoin keeps plants/cash) once API access is on.
-3. Agree on the zone gameplay with the user, then build it: path enemies, a boss per zone, and gate barriers.
-4. Upgrades, quests and map polish done. Next: achievements + achievement currency, then dodge, then fruit awakening trials (see memory/future ideas). Remember the zone 9+ cash ratio rule when new zones ship.
-4. Zones 2–5 (new arenas, enemies, bosses) — reuse the Phase 4 framework.
-5. Design real kits for the other 14 fruits (+ user animations later).
+_Updated 2026-11-03. Older steps (API access, zone gameplay, zones 2–8, upgrades, quests, fruit kits) are all done._
+1. **Owner:** set up the MacBook with `SETUP_MAC.md` (light clone, sign in as TheFruitDev, point Script Sync at the clone's `scripts/`).
+2. **Codex VFX pilot review**, once its manifest is "Ready for review":
+   - check it in Studio (testing protocol `docs/vfx/01` §7.3)
+   - do the Requests to Claude (`PoseDataVFX` → Poses, VFXCamera FOV vs SprintController, reduce-flash/motion toggles)
+   - write the wave-A briefs
+3. Fire the untested mini-ults/moves (Gravity, Tempest, Aurora, Gem, Thunderbird) in a temp-DataStore playtest; check the 7-button move bar on a phone screen.
+4. Refresh the Fruits `Role` texts for the new kits.
+5. Before launch:
+   - real pass/product ids in `Config/Monetization`
+   - `Players.MaxPlayers = 8`
+   - a new `DataStoreName`
+   - recheck the paid-random-items policy (odds shown, PolicyService gating)
