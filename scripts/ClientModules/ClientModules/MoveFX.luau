@@ -452,12 +452,7 @@ function MoveFX.WatchEnemy(model: Model)
 		return
 	end
 	watched[model] = true
-	task.spawn(function()
-		-- StreamingEnabled: the head may arrive after the model
-		local head = (model:WaitForChild("Head", 20) or model:FindFirstChild("HumanoidRootPart")) :: BasePart?
-		if not head then
-			return
-		end
+	local function watchStatuses(head: BasePart)
 		local active: { [string]: () -> () } = {}
 		local function set(name: string, on: boolean)
 			if on and not active[name] then
@@ -495,6 +490,28 @@ function MoveFX.WatchEnemy(model: Model)
 			end
 			watched[model] = nil
 		end)
+	end
+
+	-- Zone enemies are headless logic rigs. Use their root without waiting for a Head.
+	local anchor = model:FindFirstChild("Head") or model:FindFirstChild("HumanoidRootPart")
+	if anchor and anchor:IsA("BasePart") then
+		task.spawn(watchStatuses, anchor)
+		return
+	end
+
+	-- A streamed model may arrive before either anchor. Read current statuses once one arrives.
+	local onAnchorAdded: RBXScriptConnection
+	local onDestroyed: RBXScriptConnection
+	onAnchorAdded = model.ChildAdded:Connect(function(child)
+		if child:IsA("BasePart") and (child.Name == "Head" or child.Name == "HumanoidRootPart") then
+			onAnchorAdded:Disconnect()
+			onDestroyed:Disconnect()
+			task.spawn(watchStatuses, child)
+		end
+	end)
+	onDestroyed = model.Destroying:Once(function()
+		onAnchorAdded:Disconnect()
+		watched[model] = nil
 	end)
 end
 

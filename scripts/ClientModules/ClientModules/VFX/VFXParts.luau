@@ -29,6 +29,8 @@ function Parts.Part(scope: any, size: Vector3, cf: CFrame, color: Color3, transp
 	p.Transparency = transparency or 0
 	p.Material = Enum.Material.Neon
 	p.Shape = Enum.PartType.Block
+	p.Reflectance = 0
+	p.Name = "VFXPart"
 	return p
 end
 function Parts.Ring(scope: any, at: Vector3, radius: number, color: Color3, seconds: number)

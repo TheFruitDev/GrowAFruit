@@ -1453,11 +1453,49 @@ All items from this request are done.
 - **Also refreshed** the In-Progress / Known Bugs / Next Steps sections below (they still described October 19–20 plans).
 - **Not done:** the MacBook itself isn't set up yet (the owner follows `SETUP_MAC.md`).
 
+### Phoenix Rise approval + Bubble Trap first version (2026-11-03, Windows desktop; Codex)
+
+- **Request:** owner accepted Phoenix Rise's revised ground trail and asked to continue to the next step. Recorded visual approval and selected Bubble C, first in proposed Wave A. No other new move started.
+- **Pilot handoff:** filled `docs/vfx/04_ASSET_AND_INTEGRATION_MANIFEST.md` with five shared modules, Phoenix's eleven actual MeshIds, custom pose, source pipeline, measured results and explicit unverified checks. Copied editable Blender/FBX/converter/build sources and reports into `docs/vfx/assets/PhoenixRise/`. Phone Low landscape VFX view checked in iPhone 17 Pro simulator; no physical-device FPS claim.
+- **New client files:** `MoveEffects/Bubble.luau` registers BubbleBubbleTrap and the existing Floating status hook. `VFX/VFXBubble.luau` supplies pooled Glass membranes, colored sheen, white crescents and foam pops. `VFX/BubblePose.luau` supplies a quick 0.42-second upper-body two-palm pose with release at data Delay=0.15. `VFXParts.Part` now resets pooled Name and Reflectance, preventing soap properties leaking into fire Parts. No root motion, FOV edits, extra movement lock, new sound assets, gameplay/server/core changes or new remotes.
+- **Behavior:** four bubbles follow existing -18/-6/+6/+18-degree fan, range/speed/radius; confirmed Floating drives capture, follows actual lift/descent, then pops into foam. Dead targets also pop. Visible enemy bodies are separate from their invisible logic rigs; use a matching nearby MyEnemies bounding box for shell sizing. Unclaimed Floating retains the old generic badge/tint.
+- **Tests:** actual isolated-store server hit/Floating/eight-stud lift (42.7 to 50.7), descent and crash damage; final phone Low run observed prison and foam. Final quality/fan-angle/ten-overlapping-cast/timeout/death/removal/disabled/pool-reset/non-caster-camera checks passed with no Output errors or module warnings; zero owned instances after expiry. Four-miss peak Parts/Beams/emitters/lights: High 28/60/0/1, Medium 20/44/0/0, Low 12/24/0/0. Nine protected source hashes unchanged. Reports and probe source copied into `docs/vfx/assets/BubbleTrap/`.
+- **Limits:** Bubble first version is ready for owner review, not approved/integrated. Floating lacks source metadata and authoritative projectile impact events; cosmetic victim/recent-cast prediction is interim. Manifest requests FloatingEffect/FloatingTheme. Physical phone performance, real two-client networking, full angle/Ctrl-lock matrix, actual boss cast and four-live-target maximum remain unverified. Transparent membrane is subtle at night; owner should assess contrast. No HUD/mobile UI audit.
+- **End state:** all temporary fixtures removed by Stop; Studio Edit/default viewport, PlayerData_v1 restored and confirmed, unpublished. Only test-store combat, no production grants. No Git commit/push performed by Codex in this task.
+- **Next:** owner tests Bubble C and gives art feedback; Claude reviews manifest requests/integration. Do not proceed to Syrup before this review.
+
+### RoAutomation handoff brief + committing Codex's pending work (2026-12-21, Windows desktop; Claude)
+- **Request:** the owner is switching to **RoAutomation on the MacBook** and asked for copy-paste text so its plan agent knows everything: the point of the game, every system, and the important decisions and changes.
+- **New file `docs/HANDOFF_ROAUTOMATION.md`:** a self-contained brief. Sections:
+  - ground rules
+  - what the game is
+  - core loop and systems (garden, global shop, economy/capsules, inventory, absorb/battle slots, zones with every enemy/boss/boss fruit, movement, upgrades, quests/NPC chat/tutorial, dailies, pets, witch, trials, packs, achievements, gifts, show-off)
+  - fruits by rarity and fighting style
+  - the combat overhaul
+  - economy/pacing decisions with reasons
+  - UI/art direction
+  - monetization list, paid-random-items policy
+  - code architecture table, testing recipe + gotchas
+  - VFX pipeline status, open items, first steps
+- **Found uncommitted work since the last push** (Codex, 2026-11-03 → 11-08), now committed as-is:
+  - **Visual approval:** Phoenix Rise visually approved by the owner; manifest filled (real MeshIds, sources in `docs/vfx/assets/PhoenixRise/`).
+  - **Bubble Trap** (`MoveEffects/Bubble.luau`, `VFX/VFXBubble.luau`, `VFX/BubblePose.luau`, brief `docs/vfx/06_WAVE_A_BUBBLE_TRAP_BRIEF.md`): ready for owner review.
+  - **Syrup Bee Swarm** (`MoveEffects/Syrup.luau`): ready for owner review (manifest entry 2026-11-08).
+  - **Not documented by Codex yet:**
+    - a **Bubble X "Foam Geyser"** effect (`BubbleFoamGeyser`, registered in `MoveEffects/Bubble.luau`). Codex changed Bubble X's `Effect` in `Config/Abilities.luau` from `TBurst` to `BubbleFoamGeyser`, a visual-only change.
+    - a **dodge-roll visual** (`VFX/VFXDodge.luau`), called from `Controllers/HoverController.luau` for the local roll and for other players via their `DodgeUntil` attribute.
+  - **Small core edits by Codex:**
+    - `MoveFX.WatchEnemy` now anchors status looks on the root for headless zone rigs and waits for a streamed anchor.
+    - `VFXParts` resets pooled Name/Reflectance.
+- **Claude hasn't code-reviewed these Codex changes yet.** They're committed so the MacBook has them.
+- **Tested:** n/a (docs + commit). `git pull` was up to date. Nothing was run in Studio this session.
+- **Next:**
+  - owner reviews Bubble Trap, Bee Swarm, Foam Geyser and the dodge roll in Studio
+  - answer manifest requests 1–4 (priority: the `FloatingEffect` attribute)
+  - review Codex's edits to MoveFX / HoverController / Abilities
+
 ## In-Progress
-- **Codex VFX pilot:** Ember C "Phoenix Rise" (`docs/vfx/03_PILOT_EMBER_PHOENIX_RISE.md`). Codex is building it. When the manifest says "Ready for review":
-  1. review it in Studio with the owner
-  2. answer the "Requests to Claude"
-  3. write the wave-A briefs
+- **Codex VFX:** Phoenix Rise visually approved by owner 2026-11-03. Bubble Trap first version ready for owner review; no other Wave A moves started. Real source/test bundles and filled manifest now under `docs/vfx/`. Claude integration and the explicitly listed release checks remain pending. Review FloatingEffect/FloatingTheme request before broader status-effect production.
 - **Later (owner's call):** garden "Steal" feature (with monetization), fruit awakenings via trials, PvP colosseum, crafting/trading (`docs/claude-notes/future-ideas.md`).
 
 ## Original plan (historical; all phases 1–8 are built; see DEVELOPMENT_PLAN v2)
@@ -1532,10 +1570,9 @@ All items from this request are done.
 ## Next Steps
 _Updated 2026-11-03. Older steps (API access, zone gameplay, zones 2–8, upgrades, quests, fruit kits) are all done._
 1. **Owner:** set up the MacBook with `SETUP_MAC.md` (light clone, sign in as TheFruitDev, point Script Sync at the clone's `scripts/`).
-2. **Codex VFX pilot review**, once its manifest is "Ready for review":
-   - check it in Studio (testing protocol `docs/vfx/01` §7.3)
-   - do the Requests to Claude (`PoseDataVFX` → Poses, VFXCamera FOV vs SprintController, reduce-flash/motion toggles)
-   - write the wave-A briefs
+2. **Review Bubble Trap in Studio**, then continue Wave A one move at a time. Phoenix Rise already has owner visual approval.
+   - Claude: answer the filled manifest requests; prioritize Floating source metadata and future reduced-flash/motion settings. Direct pose playback works; no FOV change requested.
+   - Complete listed physical-phone/network/camera-angle release checks; verify source bundles and produce the remaining Wave A briefs before those moves begin.
 3. Fire the untested mini-ults/moves (Gravity, Tempest, Aurora, Gem, Thunderbird) in a temp-DataStore playtest; check the 7-button move bar on a phone screen.
 4. Refresh the Fruits `Role` texts for the new kits.
 5. Before launch:

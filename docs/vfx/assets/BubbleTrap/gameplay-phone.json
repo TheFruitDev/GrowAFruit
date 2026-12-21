@@ -1,0 +1,969 @@
+{
+  "FoamObserved": true,
+  "Registered": true,
+  "Viewport": "750, 381",
+  "Samples": [
+    {
+      "Enemies": [
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 0.00005350005812942982
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 0.11429749988019466
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 42.70000076293945,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 0.214614599943161
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 42.70000076293945,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 0.33120630006305873
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 42.70000076293945,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 0.44793739984743297
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 42.70000076293945,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 0.5650156000629067
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 43.518184661865234,
+          "Health": 50,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 0.6825250999536365
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 45.92951583862305,
+          "Health": 50,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 0.7975127999670804
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 48.64411926269531,
+          "Health": 50,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 0.9144544000737369
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 50.018096923828125,
+          "Health": 50,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 1.0307566998526454
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 50.70000076293945,
+          "Health": 50,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 1.1469071998726577
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 50.70000076293945,
+          "Health": 50,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 1.24781410000287
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 50.70000076293945,
+          "Health": 50,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 1.365326999919489
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 50.70000076293945,
+          "Health": 50,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 1.481217399938032
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 50.70000076293945,
+          "Health": 50,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 1.5973559999838471
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 50.70000076293945,
+          "Health": 50,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 1.7135079000145197
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 50.70000076293945,
+          "Health": 50,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 1.8147672000341117
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 50.70000076293945,
+          "Health": 50,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 1.9150046999566257
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 50.70000076293945,
+          "Health": 50,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 2.0298087999690324
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 49.95512390136719,
+          "Health": 17,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 2.1304396998602897
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 46.07651901245117,
+          "Health": 17,
+          "Name": "Seed Spitter",
+          "Floating": true
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 2.23124110000208
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 2.3322029998525977
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 2.4477583998814225
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 2.564296300057322
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 2.664937699912116
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 2.781294599873945
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 2.8966280999593437
+    },
+    {
+      "Enemies": [
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        },
+        {
+          "Y": 47.50072479248047,
+          "Health": 3000,
+          "Name": "Bramble King"
+        },
+        {
+          "Y": 43.797542572021484,
+          "Health": 650,
+          "Name": "Thornback"
+        },
+        {
+          "Y": 42.70377731323242,
+          "Health": 80,
+          "Name": "Seed Spitter"
+        },
+        {
+          "Y": 42.500648498535156,
+          "Health": 100,
+          "Name": "Sproutling"
+        }
+      ],
+      "T": 2.9974114999640733
+    }
+  ],
+  "PrisonObserved": true,
+  "Quality": "Low"
+}

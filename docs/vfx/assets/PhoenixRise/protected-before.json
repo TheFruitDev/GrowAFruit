@@ -1,0 +1,38 @@
+[
+  {
+    "Path": "C:\\Users\\reute\\OneDrive\\Documents\\Desktop\\Grow a Fruit\\scripts\\Shared\\Shared\\Config\\Abilities.luau",
+    "Hash": "E952F041D3BA5E6CE50CA0704C209F9D82BF796F2B106631BC8EDF4C92EA5FBF"
+  },
+  {
+    "Path": "C:\\Users\\reute\\OneDrive\\Documents\\Desktop\\Grow a Fruit\\scripts\\Services\\Services\\CombatMechanics.luau",
+    "Hash": "1C504F70065628BDD818D435A7472A500EDA66F4B89248F3754AC3AD973BEFAA"
+  },
+  {
+    "Path": "C:\\Users\\reute\\OneDrive\\Documents\\Desktop\\Grow a Fruit\\scripts\\Services\\Services\\CombatService.luau",
+    "Hash": "F578E2AAD92704962F96BF7B96768FEC39E94852656067FE1212ACFCC88CEC7B"
+  },
+  {
+    "Path": "C:\\Users\\reute\\OneDrive\\Documents\\Desktop\\Grow a Fruit\\scripts\\ClientModules\\ClientModules\\CombatFX.luau",
+    "Hash": "498B48D5BBF82C416D48042F5A11F50C029D3C033397DEB01CB9919FCEEB8578"
+  },
+  {
+    "Path": "C:\\Users\\reute\\OneDrive\\Documents\\Desktop\\Grow a Fruit\\scripts\\ClientModules\\ClientModules\\MoveFX.luau",
+    "Hash": "440FC1DC11812C080ADFC48FC637C18CF79D63E30A245B3356C78E4C09D1B8F6"
+  },
+  {
+    "Path": "C:\\Users\\reute\\OneDrive\\Documents\\Desktop\\Grow a Fruit\\scripts\\ClientModules\\ClientModules\\PoseData.luau",
+    "Hash": "89FCAEBA9E6ED4F7729120AD4BC88E2435A631C9891963642B4FE44C1A6DD314"
+  },
+  {
+    "Path": "C:\\Users\\reute\\OneDrive\\Documents\\Desktop\\Grow a Fruit\\scripts\\ClientModules\\ClientModules\\Poses.luau",
+    "Hash": "C5F88FEAA1040DDFE332CA60CADE64FEDAE1F36BCB300308BA33198BCABC24A3"
+  },
+  {
+    "Path": "C:\\Users\\reute\\OneDrive\\Documents\\Desktop\\Grow a Fruit\\scripts\\Controllers\\Controllers\\CombatController.luau",
+    "Hash": "8CDAEA0AAD1950CDE1E25127D8E20F7C1C427948193DE88064B8674DF1C180A0"
+  },
+  {
+    "Path": "C:\\Users\\reute\\OneDrive\\Documents\\Desktop\\Grow a Fruit\\scripts\\Controllers\\Controllers\\SprintController.luau",
+    "Hash": "A473D38B3C6D328048FBBAA8567F131574C63E006C403FB3B646B8BAFCF2F840"
+  }
+]

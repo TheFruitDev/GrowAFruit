@@ -1,0 +1,132 @@
+{
+  "Errors": [],
+  "Passed": true,
+  "Results": {
+    "Low": {
+      "Clean": {
+        "Beams": 0,
+        "Discs": 0,
+        "Lights": 0,
+        "Emitters": 0,
+        "Parts": 0,
+        "Scopes": 0
+      },
+      "AfterDuration": {
+        "Beams": 18,
+        "Discs": 0,
+        "Lights": 0,
+        "Emitters": 0,
+        "Parts": 3,
+        "Scopes": 1
+      },
+      "Geometry": {
+        "Length": 45,
+        "Scars": 1,
+        "MaxHalfWidth": 4.36480712890625
+      },
+      "Active": {
+        "Beams": 18,
+        "Discs": 0,
+        "Lights": 0,
+        "Emitters": 2,
+        "Parts": 3,
+        "Scopes": 1
+      }
+    },
+    "Disabled": {
+      "Beams": 0,
+      "Discs": 0,
+      "Lights": 0,
+      "Emitters": 0,
+      "Parts": 0,
+      "Scopes": 0
+    },
+    "Overlap": {
+      "Beams": 0,
+      "Discs": 0,
+      "Lights": 0,
+      "Emitters": 0,
+      "Parts": 0,
+      "Scopes": 0
+    },
+    "High": {
+      "Clean": {
+        "Beams": 0,
+        "Discs": 0,
+        "Lights": 0,
+        "Emitters": 0,
+        "Parts": 0,
+        "Scopes": 0
+      },
+      "AfterDuration": {
+        "Beams": 48,
+        "Discs": 0,
+        "Lights": 1,
+        "Emitters": 0,
+        "Parts": 3,
+        "Scopes": 1
+      },
+      "Geometry": {
+        "Length": 45,
+        "Scars": 1,
+        "MaxHalfWidth": 5
+      },
+      "Active": {
+        "Beams": 48,
+        "Discs": 0,
+        "Lights": 1,
+        "Emitters": 2,
+        "Parts": 3,
+        "Scopes": 1
+      }
+    },
+    "PairedCast": {
+      "Peak": {
+        "Beams": 62,
+        "Lights": 2,
+        "Emitters": 4,
+        "Parts": 26,
+        "Scopes": 2
+      },
+      "Clean": {
+        "Beams": 0,
+        "Discs": 0,
+        "Lights": 0,
+        "Emitters": 0,
+        "Parts": 0,
+        "Scopes": 0
+      }
+    },
+    "Medium": {
+      "Clean": {
+        "Beams": 0,
+        "Discs": 0,
+        "Lights": 0,
+        "Emitters": 0,
+        "Parts": 0,
+        "Scopes": 0
+      },
+      "AfterDuration": {
+        "Beams": 30,
+        "Discs": 0,
+        "Lights": 0,
+        "Emitters": 0,
+        "Parts": 3,
+        "Scopes": 1
+      },
+      "Geometry": {
+        "Length": 45,
+        "Scars": 1,
+        "MaxHalfWidth": 4.324981689453125
+      },
+      "Active": {
+        "Beams": 30,
+        "Discs": 0,
+        "Lights": 0,
+        "Emitters": 2,
+        "Parts": 3,
+        "Scopes": 1
+      }
+    }
+  }
+}

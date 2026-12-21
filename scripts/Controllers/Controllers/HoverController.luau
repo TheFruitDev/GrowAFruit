@@ -9,7 +9,7 @@
 --     (UpgradesController, saved as data.HoverLevelPick). Not allowed against a boss
 --     you haven't beaten yet (the server turns it off); rematches are fine. Enemies can still hit you.
 --   * Dodge roll: a quick dash in the direction you're moving (or facing). The server gives a
---     moment of invulnerability (DodgeUntil) and owns the cooldown. (The roll animation comes later.)
+--     moment of invulnerability (DodgeUntil) and owns the cooldown.
 -- Server keeps the "Hovering" player attribute; every client draws hover looks from it
 -- (CombatFX.Hover, themed by the player's absorbed fruit).
 
@@ -28,6 +28,7 @@ local Net = require(Shared.Net)
 local UIKit = require(script.Parent.Parent.ClientModules.UIKit)
 local CombatFX = require(script.Parent.Parent.ClientModules.CombatFX)
 local Poses = require(script.Parent.Parent.ClientModules.Poses)
+local DodgeFX = require(script.Parent.Parent.ClientModules.VFX.VFXDodge)
 local DataController = require(script.Parent.DataController)
 local HUDController = require(script.Parent.HUDController)
 
@@ -136,7 +137,7 @@ local function dodge()
 	local character = player.Character
 	local humanoid = character and character:FindFirstChildOfClass("Humanoid")
 	local root = character and character:FindFirstChild("HumanoidRootPart") :: BasePart?
-	if not humanoid or not root or humanoid.Health <= 0 then
+	if not character or not humanoid or not root or humanoid.Health <= 0 then
 		return
 	end
 	if player:GetAttribute("NoMoves") or player:GetAttribute("Placing") then
@@ -152,7 +153,8 @@ local function dodge()
 	dodgeDir = (move.Magnitude > 0.1 and move or facing).Unit
 	dodgeEndsAt = now + GameSettings.DodgeSeconds
 	Net.Send("Dodge")
-	-- a little camera kick so it feels like a burst (the roll animation comes later)
+	DodgeFX.Play(character, dodgeDir, true)
+	-- A small camera kick follows the dodge.
 	local camera = Workspace.CurrentCamera
 	if camera then
 		local fov = camera.FieldOfView
@@ -205,6 +207,17 @@ local function holdEnd(key: Enum.KeyCode)
 end
 
 local function watch(who: Player)
+	if who ~= player then
+		who:GetAttributeChangedSignal("DodgeUntil"):Connect(function()
+			local untilTime = who:GetAttribute("DodgeUntil")
+			local character = who.Character
+			local root = character and character:FindFirstChild("HumanoidRootPart") :: BasePart?
+			if typeof(untilTime) == "number" and character and root then
+				local elapsed = Workspace:GetServerTimeNow() - (untilTime - GameSettings.DodgeInvulnerable)
+				DodgeFX.Play(character, root.AssemblyLinearVelocity, false, elapsed)
+			end
+		end)
+	end
 	who:GetAttributeChangedSignal("Hovering"):Connect(function()
 		refresh(who)
 	end)

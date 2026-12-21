@@ -2,7 +2,7 @@
 
 This page gets a fresh Claude Code session (on the Windows desktop or the MacBook) up to speed fast. Read it fully, then the files it points to. **Keep the "Current status" section true.** Update it at the end of every session (see "Logging rules").
 
-_Last updated: 2026-11-03 by Claude (Windows desktop)._
+_Last updated: 2026-12-21 by Claude (Windows desktop). Switching to RoAutomation on the MacBook? Give it `docs/HANDOFF_ROAUTOMATION.md`._
 
 ---
 
@@ -47,10 +47,11 @@ _Last updated: 2026-11-03 by Claude (Windows desktop)._
 - Code: `Config/Abilities`, `CombatService`, `CombatMechanics`, `EnemyService`, client `CombatFX` + `MoveFX`.
 
 **In progress:**
-- **Codex is building the VFX pilot** (Ember C "Phoenix Rise").
-  - Files exist but **haven't been reviewed by Claude or the owner**: `ClientModules/VFX/*`, `ClientModules/MoveEffects/Ember.luau`, `ClientModules/PoseDataVFX.luau`.
-  - The manifest is still empty (not "Ready for review").
-- When it's ready: review in Studio, answer the "Requests to Claude" (known: load `PoseDataVFX` into `Poses.Library`, FOV integration with SprintController, reduce-flash / reduce-camera-motion toggles), then write the wave-A briefs (`docs/vfx/01` §7.1).
+- **Phoenix Rise visually approved by the owner (2026-11-03)**, including the continuous ragged scorch trail. Real mesh IDs, source files, results and unverified release checks are now in `docs/vfx/04_ASSET_AND_INTEGRATION_MANIFEST.md`.
+- **Bubble C "Bubble Trap": first version ready for owner review.** New `MoveEffects/Bubble`, `VFX/VFXBubble`, `VFX/BubblePose`; shared Part acquisition resets Name/Reflectance. Actual hit/lift/crash and High/Medium/Low cleanup passed. No gameplay/core edits. Working brief: `docs/vfx/06_WAVE_A_BUBBLE_TRAP_BRIEF.md` (Codex-derived from existing handoff).
+- **Claude integration still pending:** answer the manifest requests, especially Floating source metadata and future VFX/reduced-motion settings. PoseDataVFX is played directly; no FOV integration is needed. Review remaining phone-performance/network/camera-matrix gaps before launch. Do not start Syrup until Bubble Trap owner review.
+- **Syrup C "Bee Swarm"** (`MoveEffects/Syrup.luau`): ready for owner review (2026-11-08). **Also present but undocumented:** a Bubble X "Foam Geyser" effect (`BubbleFoamGeyser`; Bubble X's Effect id changed in Abilities) and a dodge-roll visual (`VFX/VFXDodge`, hooked in HoverController). Claude hasn't code-reviewed any Codex changes yet.
+- Handoff source/test bundles: `docs/vfx/assets/PhoenixRise/` and `docs/vfx/assets/BubbleTrap/`. Studio left in Edit with default viewport and PlayerData_v1 restored. No place published.
 
 **Open items / known gaps:**
 - Moves for Gravity, Tempest, Aurora, Gem and Thunderbird haven't been fired one by one in a test (same code paths as tested moves).

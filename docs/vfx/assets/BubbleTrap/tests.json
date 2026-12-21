@@ -1,0 +1,115 @@
+{
+  "Errors": [],
+  "Passed": true,
+  "Results": {
+    "Timeout": {
+      "Beams": 0,
+      "Scopes": 0,
+      "Emitters": 0,
+      "Lights": 0,
+      "Parts": 0
+    },
+    "Removal": {
+      "Beams": 0,
+      "Scopes": 0,
+      "Emitters": 0,
+      "Lights": 0,
+      "Parts": 0
+    },
+    "High": {
+      "FanAngles": [
+        -17.999831091169867,
+        -6.000029888895915,
+        6.000029888895915,
+        17.999831091169867
+      ],
+      "Peak": {
+        "Beams": 60,
+        "Scopes": 5,
+        "Emitters": 0,
+        "Lights": 1,
+        "Parts": 28
+      },
+      "Clean": {
+        "Beams": 0,
+        "Scopes": 0,
+        "Emitters": 0,
+        "Lights": 0,
+        "Parts": 0
+      }
+    },
+    "NonCasterCameraUnchanged": true,
+    "Low": {
+      "FanAngles": [
+        -17.999818867128276,
+        -5.999847999685784,
+        5.999847999685784,
+        17.999818867128276
+      ],
+      "Peak": {
+        "Beams": 24,
+        "Scopes": 5,
+        "Emitters": 0,
+        "Lights": 0,
+        "Parts": 12
+      },
+      "Clean": {
+        "Beams": 0,
+        "Scopes": 0,
+        "Emitters": 0,
+        "Lights": 0,
+        "Parts": 0
+      }
+    },
+    "DeathPop": {
+      "Beams": 0,
+      "Scopes": 0,
+      "Emitters": 0,
+      "Lights": 0,
+      "Parts": 0
+    },
+    "TenOverlappingCasts": {
+      "Beams": 0,
+      "Scopes": 0,
+      "Emitters": 0,
+      "Lights": 0,
+      "Parts": 0
+    },
+    "Disabled": {
+      "Beams": 0,
+      "Scopes": 0,
+      "Emitters": 0,
+      "Lights": 0,
+      "Parts": 0
+    },
+    "PoolReset": {
+      "Beams": 0,
+      "Scopes": 0,
+      "Emitters": 0,
+      "Lights": 0,
+      "Parts": 0
+    },
+    "Medium": {
+      "FanAngles": [
+        -18.000030704566154,
+        -6.00004036362803,
+        6.00004036362803,
+        18.000030704566154
+      ],
+      "Peak": {
+        "Beams": 44,
+        "Scopes": 5,
+        "Emitters": 0,
+        "Lights": 0,
+        "Parts": 20
+      },
+      "Clean": {
+        "Beams": 0,
+        "Scopes": 0,
+        "Emitters": 0,
+        "Lights": 0,
+        "Parts": 0
+      }
+    }
+  }
+}

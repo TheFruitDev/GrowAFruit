@@ -146,7 +146,7 @@ local kits: { [string]: Kit } = {
 		M1 = { Name = "Bubble Pop", Kind = "Melee", Damage = 9, Cooldown = 0.32, Range = 11, Arc = 80, Effect = "TCombo", Combo = 3, Finisher = { DamageMult = 2, Knockback = 30 } },
 		Skills = {
 			Z = { Name = "Bubble Barrage", Tier = "Basic", Kind = "Projectile", Damage = 10, Cooldown = 4, Range = 70, Speed = 80, Radius = 3, Count = 5, Spread = 40, Delay = 0.12, Slow = { Factor = 0.7, Seconds = 1.5 }, Effect = "TBolt" },
-			X = { Name = "Foam Geyser", Tier = "Basic", Kind = "GroundAoE", Damage = 26, Cooldown = 8, Range = 50, Radius = 10, Delay = 0.4, Knockback = 25, Slow = { Factor = 0.5, Seconds = 2.5 }, Effect = "TBurst" },
+			X = { Name = "Foam Geyser", Tier = "Basic", Kind = "GroundAoE", Damage = 26, Cooldown = 8, Range = 50, Radius = 10, Delay = 0.4, Knockback = 25, Slow = { Factor = 0.5, Seconds = 2.5 }, Effect = "BubbleFoamGeyser" },
 			-- big bubbles: anything hit gets wrapped, floats up helplessly and pops
 			C = { Name = "Bubble Trap", Tier = "Signature", Kind = "Projectile", Damage = 12, Cooldown = 12, Range = 70, Speed = 70, Radius = 3.5, Count = 4, Spread = 36, Delay = 0.15,
 				Float = { Seconds = 1.4, Height = 8, Crash = 2.2 }, Effect = "BubbleBubbleTrap" },

@@ -154,27 +154,70 @@ local function cast(ctx: any)
 	scope:At(impact + 0.23, function() for _, p in cracks do scope:Release(p) end end)
 end
 
+-- A single ground-hugging scar: shared cross-sections keep every segment joined.
+-- Beams are fixed to the ground plane, never billboarded toward the camera.
+local function scorchTrail(scope: any, from: Vector3, dir: Vector3, length: number, width: number)
+	local anchor = Parts.Part(scope, Vector3.one * 0.05, CFrame.new(from), COAL, 1)
+	anchor.Name = "PhoenixScorchTrail"
+	local right = CFrame.lookAt(Vector3.zero, dir).RightVector
+	local n = scope.Quality == "Low" and 6 or scope.Quality == "Medium" and 8 or 10
+	local nodes, surfaces = {}, {}
+	local function attachment(at: Vector3, lift: number): Attachment
+		local a = Instance.new("Attachment")
+		a.CFrame = anchor.CFrame:ToObjectSpace(CFrame.fromMatrix(at + Vector3.new(0, lift, 0), dir, right, dir:Cross(right)))
+		a.Parent = anchor
+		return a
+	end
+	local function ribbon(a: Attachment, b: Attachment, w0: number, w1: number, color: Color3, alpha: number, glow: number)
+		local beam = Instance.new("Beam")
+		beam.Name = glow == 0 and "CharredGround" or "EmberFissure"
+		beam.Attachment0 = a beam.Attachment1 = b
+		beam.FaceCamera = false beam.Segments = 1
+		beam.Width0 = w0 beam.Width1 = w1
+		beam.Color = ColorSequence.new(color) beam.Transparency = NumberSequence.new(alpha)
+		beam.LightEmission = glow beam.LightInfluence = glow == 0 and 1 or 0
+		beam.Parent = anchor
+		table.insert(surfaces, {Beam = beam, Alpha = alpha, Color = color, Glow = glow})
+	end
+	for i = 0, n do
+		local u = i / n
+		local sideways = (i == 0 or i == n) and 0 or scope.Random:NextNumber(-0.09, 0.09) * width
+		local at = ground(from + dir * (u * length) + right * sideways)
+		local span = width * (i == 0 and 0.24 or i == n and 0.015 or scope.Random:NextNumber(0.62, 0.88))
+		span = math.min(span, (width - 2 * math.abs(sideways)) / 1.18)
+		local fissure = width * (i == 0 and 0.012 or i == n and 0.002 or scope.Random:NextNumber(0.009, 0.025))
+		nodes[i + 1] = {At = at, Width = span, Fissure = fissure, Edge = attachment(at, 0), Ember = attachment(at, 0.025), Core = attachment(at, 0.045)}
+	end
+	for i = 1, n do
+		local a, b = nodes[i], nodes[i + 1]
+		ribbon(a.Edge, b.Edge, a.Width, b.Width, COAL, 0.5, 0)
+		ribbon(a.Ember, b.Ember, a.Fissure * 2.2, b.Fissure * 2.2, RED, 0.6, 0.6)
+		ribbon(a.Core, b.Core, a.Fissure, b.Fissure, ORANGE, 0.28, 1)
+		if scope.Quality == "High" then
+			ribbon(a.Edge, b.Edge, a.Width * 1.18, b.Width * 1.18, COAL, 0.78, 0)
+		end
+	end
+	-- Connected, tapered offshoots suggest heat spreading from the flight path.
+	if scope.Quality ~= "Low" then
+		for i = 3, n - 1, 2 do
+			local node = nodes[i]
+			local side = i % 4 == 1 and -1 or 1
+			local elbow = ground(node.At + dir * (length / n * 0.4) + right * (side * node.Width * 0.2))
+			local tip = ground(node.At + dir * (length / n * 0.1) + right * (side * node.Width * 0.45))
+			local a, b = attachment(elbow, 0.045), attachment(tip, 0.045)
+			ribbon(node.Core, a, node.Fissure * 0.7, node.Fissure * 0.45, ORANGE, 0.32, 1)
+			ribbon(a, b, node.Fissure * 0.45, 0, RED, 0.36, 0.7)
+		end
+	end
+	return surfaces
+end
+
 local function lane(data: any, _theme: any, isMine: boolean)
 	local scope = Core.Begin({Origin = data.Origin, IsLocal = isMine}, data.Duration + 0.4)
 	if not scope.Enabled then scope:Finish() return end
 	local from, dir = data.Origin, data.Direction
 	local length, width, duration = data.Length, data.Width, data.Duration
-	local n = scope.Quality == "Low" and 3 or scope.Quality == "Medium" and 5 or 7
-	local strips = {}
-	for i = 1, n do
-		local at = ground(from + dir * ((i - 0.5) * length / n))
-		local cf = CFrame.lookAt(at, at + dir)
-		local base = Parts.Part(scope, Vector3.new(width, 0.06, length / n * 1.3), cf, scope.Quality == "High" and COAL or RED, 0.6)
-		base.Name = "PhoenixScorch"
-		base.Material = scope.Quality == "High" and Enum.Material.SmoothPlastic or Enum.Material.Neon
-		local mesh = Instance.new("SpecialMesh") mesh.MeshType = Enum.MeshType.Sphere mesh.Parent = base
-		table.insert(strips, base)
-		if scope.Quality == "High" then
-			local crack = Parts.Part(scope, Vector3.new(width * scope.Random:NextNumber(0.35, 0.6), 0.025, 0.12), (cf + Vector3.new(0, 0.05, 0)) * CFrame.Angles(0, scope.Random:NextNumber(-0.9, 0.9), 0), RED, 0.15)
-			crack.Name = "PhoenixCrack"
-			table.insert(strips, crack)
-		end
-	end
+	local surfaces = scorchTrail(scope, from, dir, length, width)
 	local emitters = {}
 	for i = 1, 2 do
 		local at = ground(from + dir * ((i - 0.5) * length / 2))
@@ -188,11 +231,11 @@ local function lane(data: any, _theme: any, isMine: boolean)
 			extinguished = true
 			for _, e in emitters do e.Enabled = false end
 		end
+		if not extinguished then return end
 		local fade = math.clamp((t - duration) / 0.35, 0, 1)
-		for _, p in strips do
-			local alpha = p.Name == "PhoenixScorch" and 0.6 or 0.15
-			p.Transparency = alpha + fade * (1 - alpha)
-			if t >= duration then p.Color = RED:Lerp(COAL, fade) end
+		for _, surface in surfaces do
+			surface.Beam.Transparency = NumberSequence.new(surface.Alpha + fade * (1 - surface.Alpha))
+			if fade > 0 and surface.Glow > 0 then surface.Beam.Color = ColorSequence.new(surface.Color:Lerp(COAL, fade)) end
 		end
 	end)
 end
